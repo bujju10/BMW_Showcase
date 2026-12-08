@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bugatti Veyron Showcase</title>
+    <style>
+        body {
+            margin: 0;
+            overflow-x: hidden;
+            font-family: sans-serif;
+        }
+
+        /* --- Viewport 1 (Main1) --- */
+        .Main1 {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+        }
+
+        #Main1_Image {
+            width: 100vw;
+            height: 100vh;
+            object-fit: cover;
+        }
+
+        .Sub11 {
+            position: absolute;
+            top: 50px;
+            right: 50px;
+        }
+
+        .Sub11 img {
+            width: 80px;
+        }
+
+        .Sub12 {
+            position: absolute;
+            top: 50px;
+            left: 50px;
+        }
+
+        .Sub12 img {
+            width: 180px;
+        }
+
+        .Sub13 {
+            position: absolute;
+            top: 30vh;
+            left: 50px;
+        }
+
+        .Sub13 table {
+            border-collapse: collapse;
+        }
+
+        .Sub13 td {
+            padding-bottom: 20px;
+            font-size: x-large;
+            color: yellow;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .Sub13 td:hover {
+            padding-left: 40px;
+            color: rgb(170, 9, 9);
+        }
+
+        .Sub14 {
+            position: absolute;
+            top: 20px;
+            width: 100vw;
+            text-align: center;
+            color: white;
+            font-size: 40px;
+            margin: 0;
+        }
+
+        .Sub14 span {
+            color: rgb(170, 9, 9);
+        }
+
+        /* --- Viewport 2 (Main2) --- */
+        .Main2 {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            background-color: black;
+        }
+
+        .Sub21 {
+            position: absolute;
+            width: 40vw;
+            height: 40vh;
+            left: 5vw;
+            top: 30vh;
+            font-size: x-large;
+            color: red;
+            text-align: center;
+        }
+
+        .Sub22 {
+            position: absolute;
+            width: 50vw;
+            height: 100vh;
+            left: 50vw; 
+            background-color: brown;
+            transition: all 3s ease-in-out;
+        }
+
+        .Sub22 img {
+            width: 50vw;
+            height: 100vh;
+            object-fit: cover;
+        }
+
+        /* Hover animation to slide the image division */
+        .Main2:hover .Sub22 {
+            left: 0vw;
+        }
+
+        .Sub23 {
+            width: 100vw;
+            height: 100vh;
+        }
+
+        .Sub23 img {
+            width: 100vw;
+            height: 100vh;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- First Screen Viewport -->
+    <div class="Main1">
+        <!-- Background Image -->
+        <img src="https://images3.alphacoders.com/106/1064171.jpg" alt="BMW Background" id="Main1_Image">
+        
+        <!-- BMW Logo Top Right -->
+        <div class="Sub11">
+            <img src="https://www.freepnglogos.com/uploads/bmw-brand-logo-0.png" alt="Logo">
+        </div>
+
+        <!-- BMW Brand Name Top Left -->
+        <div class="Sub12">
+            <img src="https://1000logos.net/wp-content/uploads/2022/04/BMW-M5-Logo.png" alt="Brand Name">
+        </div>
+
+        <!-- Left Navigation Menu -->
+        <div class="Sub13">
+            <table>
+                <tr><td>Home</td></tr>
+                <tr><td>Bookings</td></tr>
+                <tr><td>Models</td></tr>
+                <tr><td>Racing</td></tr>
+                <tr><td>About</td></tr>
+            </table>
+        </div>
+
+        <!-- Main Title Bottom -->
+        <div class="Sub14">
+            <h1>BMW <span>M5 CS</span></h1>
+        </div>
+    </div>
+
+    <!-- Second Screen Viewport -->
+    <div class="Main2">
+        
+        <!-- Text Content Area (Left side) -->
+        <div class="Sub21">
+            <h1>BMW M5 CS </h1>
+            <br>
+            <p>The BMW M CS (Competition Sport) lineup represents ultra-focused, high-performance special editions that bridge the gap between standard BMW M Competition cars and track-ready machines.Engine and PerformancePowerhouse: Powered by a 3.0-liter M TwinPower Turbo inline-six engine (S58).Output: Generates up to 530 hp (390 kW) and 650 Nm of torque in models like the M2 CS.Acceleration: Sprints from 0 to 100 km/h in roughly 3.8 seconds.Top Speed: Electronically uncapped or raised to a limited top speed of 302 km/h.</p>
+        </div>
+
+        <!-- Sliding Image Area (Starts on right, slides left on hover) -->
+        <div class="Sub22">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGPCYV3tEnDwIVwLuelUjbY59HiJJKvQXHnxB5_P-Ogsmh8tXFuEDlfC8&s=10" alt="Bugatti Red Portrait">
+        </div>
+
+        <!-- Background Image Container for Main2 (Added at end of lesson) -->
+        <div class="Sub23">
+            <img src="https://wallpapercave.com/wp/wp3457778.jpg" alt="Bugatti Background 2">
+        </div>
+
+    </div>
+
+</body>
+</html>
